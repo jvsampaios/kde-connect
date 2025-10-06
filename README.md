@@ -1,5 +1,12 @@
 # KDE Connect - desktop app
 
+Fork 
+
+Isabel Cristina de Oliveira Lopes - 588192
+João Victor Sampaio da Silva - 584236
+Vitória Regina Nicolau Silvestre de Almada - 584335
+
+
 KDE Connect is a multi-platform app that allows your devices to communicate (eg: your phone and your computer).
 
 ## (Some) Features
